@@ -151,5 +151,14 @@
   "metano": 2.164,
   "benzinaServito": 2.022,
   "gasolioServito": 2.295
+ },
+ {
+  "date": "2026-12-13",
+  "benzina": 1.883,
+  "gasolio": 2.158,
+  "gpl": 0.846,
+  "metano": 2.165,
+  "benzinaServito": 2.02,
+  "gasolioServito": 2.293
  }
 ]
